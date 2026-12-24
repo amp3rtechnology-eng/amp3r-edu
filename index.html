@@ -1,0 +1,362 @@
+<!doctype html><html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#075a9e"><title>AMP3R EDU START V0.3</title><link rel="stylesheet" href="estilos.css"></head><body><main class="app" id="amp-app"><header class="hero"><div class="brand">AMP<strong>3</strong>R <strong>EDU</strong></div><div class="tag">TECHNOLOGY · SOLUCIONES A TU MEDIDA</div></header><section class="school"><h1>🏫 Escuela Demostrativa AMP3R</h1><p>Asistente inteligente de atención escolar · Versión 0.3</p></section><section class="content"><div class="notice">🟡 Demostración con información ficticia y plantillas sin validar. No introduzcas datos personales.</div><div class="chat" id="chat" role="log" aria-live="polite" aria-label="Conversación"></div><div class="menu-title">¿Qué deseas consultar?</div><div class="grid" id="topics"><button type="button" data-category="Calendario">📅 Calendario</button><button type="button" data-category="Inscripciones">📝 Inscripciones</button><button type="button" data-category="Horarios">⏰ Horarios</button><button type="button" data-category="Avisos">📢 Avisos</button><button type="button" data-category="Ubicación">📍 Ubicación</button><button type="button" data-category="Contacto">☎️ Contacto</button></div><div class="suggestions" id="suggestions" aria-label="Preguntas sugeridas"></div><form class="form" id="form"><input id="question" aria-label="Escribe tu pregunta" placeholder="Escribe tu pregunta..." maxlength="250" autocomplete="off"><button class="send" type="submit">Enviar ➤</button></form><div class="actions"><button type="button" id="home">↩ Menú principal</button><button type="button" id="clear">↻ Reiniciar conversación</button></div></section><footer class="footer">AMP3R TECHNOLOGY · Prototipo local sin registro de usuarios ni IA generativa</footer></main><script type="application/json" id="knowledge">[
+  {
+    "id": "CAL-001",
+    "categoria": "Calendario",
+    "pregunta": "¿Cuándo inicia el ciclo escolar?",
+    "variaciones": [
+      "inicio de clases",
+      "cuándo regresamos",
+      "comienzo del ciclo"
+    ],
+    "respuesta": "El inicio del ciclo escolar está programado para [FECHA DE INICIO]. Consulta el calendario oficial: [ENLACE AL CALENDARIO].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CAL-002",
+    "categoria": "Calendario",
+    "pregunta": "¿Cuándo son las vacaciones?",
+    "variaciones": [
+      "periodo vacacional",
+      "cuándo salimos de vacaciones",
+      "descanso escolar"
+    ],
+    "respuesta": "El próximo periodo vacacional será [FECHAS], conforme al calendario escolar aplicable. Consulta los avisos oficiales.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CAL-003",
+    "categoria": "Calendario",
+    "pregunta": "¿Qué días no habrá clases?",
+    "variaciones": [
+      "suspensión de clases",
+      "días sin clases",
+      "días festivos"
+    ],
+    "respuesta": "Los próximos días sin actividades son [FECHA 1], [FECHA 2] y [FECHA 3], sujetos a confirmación institucional.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CAL-004",
+    "categoria": "Calendario",
+    "pregunta": "¿Cuándo termina el ciclo escolar?",
+    "variaciones": [
+      "fin de cursos",
+      "último día de clases",
+      "cierre del ciclo"
+    ],
+    "respuesta": "El ciclo escolar finalizará el [FECHA], según el calendario aplicable. Consulta los avisos para ceremonias y entrega de documentos.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CAL-005",
+    "categoria": "Calendario",
+    "pregunta": "¿Cuándo son las reuniones de padres de familia?",
+    "variaciones": [
+      "junta de padres",
+      "reunión escolar",
+      "cita con padres"
+    ],
+    "respuesta": "La próxima reunión está programada para [FECHA], a las [HORA], en [LUGAR]. Si no hay una reunión confirmada, consulta a la administración.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "INS-006",
+    "categoria": "Inscripciones",
+    "pregunta": "¿Cuándo comienzan las inscripciones?",
+    "variaciones": [
+      "fecha de inscripción",
+      "periodo de registro",
+      "cuándo puedo inscribir"
+    ],
+    "respuesta": "El periodo de inscripciones será del [FECHA INICIAL] al [FECHA FINAL]. Confirma las fechas en los canales oficiales.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "INS-007",
+    "categoria": "Inscripciones",
+    "pregunta": "¿Qué documentos necesito para inscribir a mi hijo?",
+    "variaciones": [
+      "requisitos de inscripción",
+      "papeles para inscribir",
+      "documentos de ingreso"
+    ],
+    "respuesta": "Los documentos requeridos son [DOCUMENTO 1], [DOCUMENTO 2], [DOCUMENTO 3] y [DOCUMENTO 4]. Confirma la lista con administración. No envíes documentos personales por este chat.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "INS-008",
+    "categoria": "Inscripciones",
+    "pregunta": "¿Cuánto cuesta la inscripción?",
+    "variaciones": [
+      "cuota de inscripción",
+      "pago de ingreso",
+      "precio de inscripción"
+    ],
+    "respuesta": "Consulta la información oficial sobre posibles cuotas o aportaciones en [ENLACE O CONTACTO OFICIAL]. La institución confirmará los conceptos aplicables.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "INS-009",
+    "categoria": "Inscripciones",
+    "pregunta": "¿Todavía hay lugares disponibles?",
+    "variaciones": [
+      "cupo disponible",
+      "quedan vacantes",
+      "hay espacio"
+    ],
+    "respuesta": "La disponibilidad de lugares debe confirmarse con la administración escolar: [TELÉFONO INSTITUCIONAL].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "INS-010",
+    "categoria": "Inscripciones",
+    "pregunta": "¿Puedo realizar la inscripción por Internet?",
+    "variaciones": [
+      "inscripción en línea",
+      "registro online",
+      "trámite por internet"
+    ],
+    "respuesta": "El procedimiento autorizado es [PROCEDIMIENTO AUTORIZADO]. Si existe una plataforma oficial, accede en [ENLACE OFICIAL].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "HOR-011",
+    "categoria": "Horarios",
+    "pregunta": "¿A qué hora entran los estudiantes?",
+    "variaciones": [
+      "hora de entrada",
+      "cuándo empiezan clases",
+      "horario de ingreso"
+    ],
+    "respuesta": "El horario de entrada es: turno matutino [HORARIO]; turno vespertino [HORARIO, SI APLICA].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "HOR-012",
+    "categoria": "Horarios",
+    "pregunta": "¿A qué hora salen los estudiantes?",
+    "variaciones": [
+      "hora de salida",
+      "cuándo recoger a mi hijo",
+      "fin de jornada"
+    ],
+    "respuesta": "La salida habitual es a las [HORARIO]. Los cambios se comunicarán mediante los canales oficiales.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "HOR-013",
+    "categoria": "Horarios",
+    "pregunta": "¿Cuál es el horario de atención de la dirección?",
+    "variaciones": [
+      "horario de oficina",
+      "cuándo atiende dirección",
+      "atención administrativa"
+    ],
+    "respuesta": "La dirección atiende los [DÍAS], de [HORA INICIAL] a [HORA FINAL]. Para asuntos específicos, contacta previamente con la escuela.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "HOR-014",
+    "categoria": "Horarios",
+    "pregunta": "¿A qué hora es el recreo?",
+    "variaciones": [
+      "hora de descanso",
+      "horario del receso",
+      "cuándo es el recreo"
+    ],
+    "respuesta": "El recreo está programado de [HORARIO]. Puede variar según el grado o turno.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "HOR-015",
+    "categoria": "Horarios",
+    "pregunta": "¿Qué sucede si mi hijo llega tarde?",
+    "variaciones": [
+      "retardos",
+      "llegada tardía",
+      "tolerancia de entrada"
+    ],
+    "respuesta": "El procedimiento para retardos se encuentra en [ENLACE AL REGLAMENTO]. Para casos particulares, contacta con administración.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "AVI-016",
+    "categoria": "Avisos",
+    "pregunta": "¿Hay avisos importantes?",
+    "variaciones": [
+      "novedades escolares",
+      "comunicados recientes",
+      "anuncios"
+    ],
+    "respuesta": "Los avisos vigentes son [AVISO 1], [AVISO 2] y [AVISO 3]. Última actualización: [FECHA]. Si no hay avisos, se indicará expresamente.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "AVI-017",
+    "categoria": "Avisos",
+    "pregunta": "¿Habrá clases mañana?",
+    "variaciones": [
+      "mañana hay escuela",
+      "se suspenden clases mañana",
+      "mañana se trabaja"
+    ],
+    "respuesta": "Para [FECHA CONSULTADA], el estado oficial de actividades es [CONFIRMADO / SUSPENDIDO / SIN INFORMACIÓN ACTUALIZADA]. Si no existe confirmación, consulta a la escuela.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "AVI-018",
+    "categoria": "Avisos",
+    "pregunta": "¿Cuándo será el próximo evento escolar?",
+    "variaciones": [
+      "próximo festival",
+      "actividad escolar próxima",
+      "evento de la escuela"
+    ],
+    "respuesta": "El próximo evento es [NOMBRE], el [FECHA] a las [HORA], en [LUGAR].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "AVI-019",
+    "categoria": "Avisos",
+    "pregunta": "¿Dónde puedo consultar los comunicados escolares?",
+    "variaciones": [
+      "dónde publican avisos",
+      "comunicados oficiales",
+      "avisos de la escuela"
+    ],
+    "respuesta": "Consulta los comunicados mediante [CANAL OFICIAL] o [ENLACE OFICIAL]. Verifica que procedan de canales autorizados.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "AVI-020",
+    "categoria": "Avisos",
+    "pregunta": "¿Cómo puedo enterarme de las actividades escolares?",
+    "variaciones": [
+      "cómo saber de eventos",
+      "información de actividades",
+      "noticias escolares"
+    ],
+    "respuesta": "Puedes informarte mediante los avisos de este asistente, los comunicados oficiales, las reuniones y los canales institucionales autorizados.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "UBI-021",
+    "categoria": "Ubicación",
+    "pregunta": "¿Dónde está ubicada la escuela?",
+    "variaciones": [
+      "dirección de la escuela",
+      "dónde queda",
+      "domicilio"
+    ],
+    "respuesta": "La escuela se encuentra en [DIRECCIÓN COMPLETA], [MUNICIPIO], Hidalgo. Mapa: [ENLACE].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "UBI-022",
+    "categoria": "Ubicación",
+    "pregunta": "¿Cómo puedo llegar a la escuela?",
+    "variaciones": [
+      "ruta para llegar",
+      "indicaciones",
+      "cómo llegar"
+    ],
+    "respuesta": "Puedes obtener indicaciones mediante [ENLACE GOOGLE MAPS]. Verifica tu ruta antes de salir.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "UBI-023",
+    "categoria": "Ubicación",
+    "pregunta": "¿La escuela cuenta con biblioteca?",
+    "variaciones": [
+      "hay biblioteca",
+      "préstamo de libros",
+      "servicio de biblioteca"
+    ],
+    "respuesta": "Biblioteca: [SÍ / NO]. Horario: [HORARIO]. Servicios: [SERVICIOS]. Para más información, consulta administración.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "UBI-024",
+    "categoria": "Ubicación",
+    "pregunta": "¿La escuela tiene instalaciones deportivas?",
+    "variaciones": [
+      "canchas",
+      "espacios deportivos",
+      "áreas de deporte"
+    ],
+    "respuesta": "Las instalaciones deportivas son [INSTALACIÓN 1], [INSTALACIÓN 2] y [INSTALACIÓN 3], según disponibilidad y normas escolares.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "UBI-025",
+    "categoria": "Ubicación",
+    "pregunta": "¿La escuela cuenta con acceso para personas con discapacidad?",
+    "variaciones": [
+      "accesibilidad",
+      "rampas",
+      "acceso adaptado"
+    ],
+    "respuesta": "Las condiciones de accesibilidad verificadas son [INFORMACIÓN VERIFICADA]. Para solicitar apoyo, contacta con dirección.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CON-026",
+    "categoria": "Contacto",
+    "pregunta": "¿Cuál es el teléfono de la escuela?",
+    "variaciones": [
+      "número telefónico",
+      "llamar a la escuela",
+      "teléfono de contacto"
+    ],
+    "respuesta": "El teléfono institucional es [TELÉFONO]. Horario de atención: [HORARIO].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CON-027",
+    "categoria": "Contacto",
+    "pregunta": "¿Cuál es el correo electrónico de la escuela?",
+    "variaciones": [
+      "email escolar",
+      "dirección de correo",
+      "correo de contacto"
+    ],
+    "respuesta": "El correo institucional es [CORREO ELECTRÓNICO]. Indica claramente el motivo de tu consulta.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CON-028",
+    "categoria": "Contacto",
+    "pregunta": "¿Cómo puedo hablar con el director?",
+    "variaciones": [
+      "contactar dirección",
+      "cita con director",
+      "hablar con directora"
+    ],
+    "respuesta": "Para solicitar atención de dirección, utiliza [TELÉFONO] o [CORREO]. Horario: [HORARIO].",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CON-029",
+    "categoria": "Contacto",
+    "pregunta": "¿Cómo puedo solicitar una constancia de estudios?",
+    "variaciones": [
+      "tramitar constancia",
+      "comprobante de estudios",
+      "pedir constancia"
+    ],
+    "respuesta": "Para solicitar una constancia, sigue [PASO 1], [PASO 2] y [PASO 3]. Área responsable: [ÁREA ADMINISTRATIVA]. No compartas documentos personales en el chat.",
+    "estado": "Pendiente de validar"
+  },
+  {
+    "id": "CON-030",
+    "categoria": "Contacto",
+    "pregunta": "¿Qué hago si el asistente no puede resolver mi duda?",
+    "variaciones": [
+      "no encuentro respuesta",
+      "hablar con persona",
+      "ayuda adicional"
+    ],
+    "respuesta": "Si no puedo resolver tu duda, contacta con administración: [TELÉFONO] o [CORREO]. Gracias por utilizar AMP3R EDU.",
+    "estado": "Pendiente de validar"
+  }
+]</script><script src="asistente.js"></script></body></html>

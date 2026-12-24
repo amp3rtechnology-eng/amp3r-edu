@@ -1,0 +1,10 @@
+AMP3R EDU START V0.3
+
+1. Descomprime el ZIP.
+2. Abre index.html en Chrome, Edge o Firefox. Funciona sin conexión.
+3. Prueba las seis categorías y las preguntas libres.
+4. Para publicar: sube los archivos a un repositorio de GitHub Pages o alojamiento estático.
+5. IMPORTANTE: el asistente usa una copia de la base de conocimientos integrada en index.html para que funcione incluso sin servidor. Si editas preguntas_amp3r.json, también debes actualizar el bloque <script id="knowledge"> del HTML.
+6. Sustituye los marcadores [ENTRE CORCHETES] únicamente por datos verificados y autorizados.
+7. No uses esta versión para recopilar datos personales.
+8. La búsqueda es aproximada por palabras, no IA generativa; ante dudas remite a administración.
