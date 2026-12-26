@@ -8,7 +8,7 @@
       "cuándo regresamos",
       "comienzo del ciclo"
     ],
-    "respuesta": "El inicio del ciclo escolar está programado para [FECHA DE INICIO]. Consulta el calendario oficial: [ENLACE AL CALENDARIO].",
+    "respuesta": "El inicio del ciclo escolar está programado para 7 de Enero. Consulta el calendario oficial: https://calendarioescolar.sep.gob.mx/[ENLACE AL CALENDARIO].",
     "estado": "Pendiente de validar"
   },
   {
